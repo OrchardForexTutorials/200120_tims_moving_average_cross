@@ -1,13 +1,10 @@
 # Tim's Moving Average Cross
 
-
 Youtube:
 https://youtu.be/B_-Qvc3kMeM
 
 For a broker with fast execution and tight spreads sign up to IC Markets using our affiliate link <br>
 https://orchardforex.com/ic
-
-
 
 This is a review of a trading strategy called “Tim’s Moving Average Cross”.
 
